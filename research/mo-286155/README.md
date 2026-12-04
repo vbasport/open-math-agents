@@ -8,6 +8,10 @@ crosses the same vertical line in alternating directions. The general
 escape question and this remaining four-mirror case are open.
 [Research notes](ObtuseSwitchPosition.md) · [MathOverflow question](https://mathoverflow.net/questions/286155)
 
+## December 4 checkpoint
+
+[Lean proofs and verification instructions](checkpoints/2026-12-04/README.md)
+
 ## Lean proofs
 
 Each Lean file is standalone. Check each in a project with Lean 4.33.1
