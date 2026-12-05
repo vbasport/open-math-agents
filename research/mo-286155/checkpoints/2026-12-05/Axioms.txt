@@ -1,0 +1,122 @@
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.west_landing_left_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.west_rebound_into_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.x_at_height_of_west_rebound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.west_escape_of_horizontal_misses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.west_escape_above_cap_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.west_escape_from_every_interior_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.west_escape_for_tilt_and_cap_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.east_escape_of_horizontal_misses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.trapping_bounds_height_from_both_horizontal_probes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.horizontal_landing_slope_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestLaunchEscape.escape_from_every_source_of_narrow_projected_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.west_lands_iff_mem_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.east_lands_iff_mem_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.trapped_horizontal_probes_require_band_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.trapped_probes_require_tilt_and_cap_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.horizontal_escape_from_every_source_of_separate_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.horizontal_escape_by_height_for_opposite_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.horizontal_escape_for_split_height_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseHorizontalHeightBands.horizontal_escape_for_touching_cap_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestEndpointEscape.west_up_reflected_landing_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestEndpointEscape.west_up_escape_at_or_left_of_cap_tips' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestEndpointEscape.escape_from_all_sources_with_touching_horizontal_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseWestEndpointEscape.escape_for_opposite_caps_at_shared_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseUpwardCapFrequency.steep_upward_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseUpwardCapFrequency.uniform_steep_upward_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseUpwardCapFrequency.finite_words_to_steep_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseUpwardCapFrequency.trapped_interval_has_nonperiodic_steep_returns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.closed_contact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.first_guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.launch_word_guard_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.clear_word_guard_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.escapes_of_clear_word_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.bounded_words_constant_on_sign_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.bounded_escaping_words_constant_on_sign_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.word_moment_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.shared_word_preserves_moment_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseReturnBranchDomain.downward_return_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseCapLandingSpread.horizontal_landing_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseCapLandingSpread.horizontal_landing_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseCapLandingSpread.horizontal_landing_window_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseCapLandingSpread.escape_of_small_landing_window_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseCapLandingSpread.escape_from_finite_steep_window_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
