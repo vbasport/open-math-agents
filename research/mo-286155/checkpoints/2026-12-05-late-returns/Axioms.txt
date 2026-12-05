@@ -1,0 +1,141 @@
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.rightCapWindow_iff_landing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_bottom_required_of_lower_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.afterHit_eq_tiltedRebound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.blocked_inside_requires_upper_rebound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.blocked_requires_upper_rebound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.inside_above_upper_escapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_contact_required_of_outward_left_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_extent_required_of_outward_left_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_branch_after_far_of_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_far_descent_requires_tilt_of_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.trapped_right_branch_after_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.trapped_right_far_descent_requires_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.escape_of_small_caps_with_asymmetric_tilts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_branch_nondegenerate_of_steeper_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.escape_of_small_right_cap_width_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.trapped_right_branch_slope_spans_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.trapped_right_branch_requires_cap_width_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.right_return_slope_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.escape_of_right_branch_cap_switch_without_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.cap_window_clips_to_closed_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.cap_windows_overlap_at_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.cap_window_has_affine_guards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseFarFanCapWindows.trapped_right_branch_covered_by_cap_windows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_common_escape_interval_on_height_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_common_escape_interval_within_one_millionth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_common_escape_interval_near_supports_and_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_common_escape_interval_near_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_common_escape_interval_near_source_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_common_escape_interval_by_late_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_trap_requires_late_right_contact_and_far_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_of_off_center_caps_by_late_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_caps_escape_fan_at_any_upper_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_caps_common_escape_interval_at_any_upper_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.off_center_trap_requires_right_tilt_extent_after_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_of_off_center_caps_at_any_upper_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.trapped_lower_projection_forces_far_outer_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_of_off_center_caps_by_outer_landings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_of_small_cap_budget_after_far_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_with_short_lower_and_wider_shared_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.trapped_short_lower_requires_far_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.symmetric_branch_minima_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_of_small_separated_cap_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_with_two_asymmetric_return_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.trapped_two_branches_requires_separated_cap_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_of_small_centered_two_branch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.escape_with_two_centered_return_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_286155.ObtuseSymmetricCapBudget.trapped_centered_symmetric_requires_two_branch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
