@@ -1,0 +1,45 @@
+import OrientedNegativeAxisPart00
+import OrientedNegativeAxisPart01
+import OrientedNegativeAxisPart02
+import OrientedNegativeAxisPart03
+import OrientedNegativeAxisPart04
+import OrientedNegativeAxisPart05
+import OrientedNegativeAxisPart06
+import OrientedNegativeAxisPart07
+import OrientedNegativeAxisPart08
+import OrientedNegativeAxisPart09
+import OrientedNegativeAxisPart10
+import OrientedNegativeAxisPart11
+import OrientedNegativeAxisPart12
+import OrientedNegativeAxisPart13
+import OrientedNegativeAxisPart14
+import OrientedNegativeAxisPart15
+import OrientedNegativeAxisPart16
+import OrientedNegativeAxisPart17
+import OrientedNegativeAxisPart18
+import OrientedNegativeAxisPart19
+import OrientedNegativeAxisPart20
+import OrientedNegativeAxisPart21
+import OrientedNegativeAxisPart22
+import OrientedNegativeAxisPart23
+import OrientedNegativeAxisPart24
+import OrientedNegativeAxisPart25
+import OrientedNegativeAxisPart26
+import OrientedNegativeAxisPart27
+import OrientedNegativeAxisPart28
+import OrientedNegativeAxisPart29
+import OrientedNegativeAxisPart30
+import OrientedNegativeAxisPart31
+import OrientedNegativeAxisPart32
+import OrientedNegativeAxisPart33
+import OrientedNegativeAxisPart34
+import OrientedNegativeAxisPart35
+import OrientedNegativeAxisPart36
+import OrientedNegativeAxisPart37
+
+namespace OMA.S_mo_286155.FixedApex
+
+theorem negativeaxisRange : BoxCover negativeAxisBox 1 (5/2) (35) :=
+  (BoxCover.join (BoxCover.join (BoxCover.join (BoxCover.join (BoxCover.join orientedNegativeAxisPart00 orientedNegativeAxisPart01) (BoxCover.join orientedNegativeAxisPart02 orientedNegativeAxisPart03)) (BoxCover.join (BoxCover.join orientedNegativeAxisPart04 orientedNegativeAxisPart05) (BoxCover.join orientedNegativeAxisPart06 (BoxCover.join orientedNegativeAxisPart07 orientedNegativeAxisPart08)))) (BoxCover.join (BoxCover.join (BoxCover.join orientedNegativeAxisPart09 orientedNegativeAxisPart10) (BoxCover.join orientedNegativeAxisPart11 (BoxCover.join orientedNegativeAxisPart12 orientedNegativeAxisPart13))) (BoxCover.join (BoxCover.join orientedNegativeAxisPart14 orientedNegativeAxisPart15) (BoxCover.join orientedNegativeAxisPart16 (BoxCover.join orientedNegativeAxisPart17 orientedNegativeAxisPart18))))) (BoxCover.join (BoxCover.join (BoxCover.join (BoxCover.join orientedNegativeAxisPart19 orientedNegativeAxisPart20) (BoxCover.join orientedNegativeAxisPart21 orientedNegativeAxisPart22)) (BoxCover.join (BoxCover.join orientedNegativeAxisPart23 orientedNegativeAxisPart24) (BoxCover.join orientedNegativeAxisPart25 (BoxCover.join orientedNegativeAxisPart26 orientedNegativeAxisPart27)))) (BoxCover.join (BoxCover.join (BoxCover.join orientedNegativeAxisPart28 orientedNegativeAxisPart29) (BoxCover.join orientedNegativeAxisPart30 (BoxCover.join orientedNegativeAxisPart31 orientedNegativeAxisPart32))) (BoxCover.join (BoxCover.join orientedNegativeAxisPart33 orientedNegativeAxisPart34) (BoxCover.join orientedNegativeAxisPart35 (BoxCover.join orientedNegativeAxisPart36 orientedNegativeAxisPart37))))))
+
+end OMA.S_mo_286155.FixedApex

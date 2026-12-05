@@ -1,0 +1,44 @@
+import OrientedPositiveAxisPart00
+import OrientedPositiveAxisPart01
+import OrientedPositiveAxisPart02
+import OrientedPositiveAxisPart03
+import OrientedPositiveAxisPart04
+import OrientedPositiveAxisPart05
+import OrientedPositiveAxisPart06
+import OrientedPositiveAxisPart07
+import OrientedPositiveAxisPart08
+import OrientedPositiveAxisPart09
+import OrientedPositiveAxisPart10
+import OrientedPositiveAxisPart11
+import OrientedPositiveAxisPart12
+import OrientedPositiveAxisPart13
+import OrientedPositiveAxisPart14
+import OrientedPositiveAxisPart15
+import OrientedPositiveAxisPart16
+import OrientedPositiveAxisPart17
+import OrientedPositiveAxisPart18
+import OrientedPositiveAxisPart19
+import OrientedPositiveAxisPart20
+import OrientedPositiveAxisPart21
+import OrientedPositiveAxisPart22
+import OrientedPositiveAxisPart23
+import OrientedPositiveAxisPart24
+import OrientedPositiveAxisPart25
+import OrientedPositiveAxisPart26
+import OrientedPositiveAxisPart27
+import OrientedPositiveAxisPart28
+import OrientedPositiveAxisPart29
+import OrientedPositiveAxisPart30
+import OrientedPositiveAxisPart31
+import OrientedPositiveAxisPart32
+import OrientedPositiveAxisPart33
+import OrientedPositiveAxisPart34
+import OrientedPositiveAxisPart35
+import OrientedPositiveAxisPart36
+
+namespace OMA.S_mo_286155.FixedApex
+
+theorem positiveaxisRange : BoxCover positiveAxisBox 1 (5/4) (35) :=
+  (BoxCover.join (BoxCover.join (BoxCover.join (BoxCover.join (BoxCover.join orientedPositiveAxisPart00 orientedPositiveAxisPart01) (BoxCover.join orientedPositiveAxisPart02 orientedPositiveAxisPart03)) (BoxCover.join (BoxCover.join orientedPositiveAxisPart04 orientedPositiveAxisPart05) (BoxCover.join orientedPositiveAxisPart06 (BoxCover.join orientedPositiveAxisPart07 orientedPositiveAxisPart08)))) (BoxCover.join (BoxCover.join (BoxCover.join orientedPositiveAxisPart09 orientedPositiveAxisPart10) (BoxCover.join orientedPositiveAxisPart11 orientedPositiveAxisPart12)) (BoxCover.join (BoxCover.join orientedPositiveAxisPart13 orientedPositiveAxisPart14) (BoxCover.join orientedPositiveAxisPart15 (BoxCover.join orientedPositiveAxisPart16 orientedPositiveAxisPart17))))) (BoxCover.join (BoxCover.join (BoxCover.join (BoxCover.join orientedPositiveAxisPart18 orientedPositiveAxisPart19) (BoxCover.join orientedPositiveAxisPart20 orientedPositiveAxisPart21)) (BoxCover.join (BoxCover.join orientedPositiveAxisPart22 orientedPositiveAxisPart23) (BoxCover.join orientedPositiveAxisPart24 (BoxCover.join orientedPositiveAxisPart25 orientedPositiveAxisPart26)))) (BoxCover.join (BoxCover.join (BoxCover.join orientedPositiveAxisPart27 orientedPositiveAxisPart28) (BoxCover.join orientedPositiveAxisPart29 (BoxCover.join orientedPositiveAxisPart30 orientedPositiveAxisPart31))) (BoxCover.join (BoxCover.join orientedPositiveAxisPart32 orientedPositiveAxisPart33) (BoxCover.join orientedPositiveAxisPart34 (BoxCover.join orientedPositiveAxisPart35 orientedPositiveAxisPart36))))))
+
+end OMA.S_mo_286155.FixedApex

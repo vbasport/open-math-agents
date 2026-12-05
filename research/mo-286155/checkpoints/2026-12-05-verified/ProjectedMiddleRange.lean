@@ -1,0 +1,33 @@
+import ProjectedMiddlePart00
+import ProjectedMiddlePart01
+import ProjectedMiddlePart02
+import ProjectedMiddlePart03
+import ProjectedMiddlePart04
+import ProjectedMiddlePart05
+import ProjectedMiddlePart06
+import ProjectedMiddlePart07
+import ProjectedMiddlePart08
+import ProjectedMiddlePart09
+import ProjectedMiddlePart10
+import ProjectedMiddlePart11
+import ProjectedMiddlePart12
+import ProjectedMiddlePart13
+import ProjectedMiddlePart14
+import ProjectedMiddlePart15
+import ProjectedMiddlePart16
+import ProjectedMiddlePart17
+import ProjectedMiddlePart18
+import ProjectedMiddlePart19
+import ProjectedMiddlePart20
+import ProjectedMiddlePart21
+import ProjectedMiddlePart22
+import ProjectedMiddlePart23
+import ProjectedMiddlePart24
+import ProjectedMiddlePart25
+
+namespace OMA.S_mo_286155.FixedApex
+
+theorem middleRange : ProjectionCover rightMiddleBox 1 1 35 :=
+  (ProjectionCover.join (ProjectionCover.join (ProjectionCover.join (ProjectionCover.join projectedMiddlePart00 (ProjectionCover.join projectedMiddlePart01 projectedMiddlePart02)) (ProjectionCover.join projectedMiddlePart03 (ProjectionCover.join projectedMiddlePart04 projectedMiddlePart05))) (ProjectionCover.join (ProjectionCover.join projectedMiddlePart06 (ProjectionCover.join projectedMiddlePart07 projectedMiddlePart08)) (ProjectionCover.join (ProjectionCover.join projectedMiddlePart09 projectedMiddlePart10) (ProjectionCover.join projectedMiddlePart11 projectedMiddlePart12)))) (ProjectionCover.join (ProjectionCover.join (ProjectionCover.join projectedMiddlePart13 (ProjectionCover.join projectedMiddlePart14 projectedMiddlePart15)) (ProjectionCover.join projectedMiddlePart16 (ProjectionCover.join projectedMiddlePart17 projectedMiddlePart18))) (ProjectionCover.join (ProjectionCover.join projectedMiddlePart19 (ProjectionCover.join projectedMiddlePart20 projectedMiddlePart21)) (ProjectionCover.join (ProjectionCover.join projectedMiddlePart22 projectedMiddlePart23) (ProjectionCover.join projectedMiddlePart24 projectedMiddlePart25)))))
+
+end OMA.S_mo_286155.FixedApex
