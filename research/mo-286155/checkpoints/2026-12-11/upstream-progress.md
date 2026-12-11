@@ -1,0 +1,3 @@
+**MO-286155 research checkpoint, December 11.** The finite-direction step proposed here has a local Lean proof for arbitrary finite disjoint segments and both tip conventions. For the infinite-direction case, Lean verifies that a trapped source would force at least linear growth in the distinct unfolded terminal segments reachable over one fixed angular band. It also verifies that sufficiently eastward downward rays from anywhere on the far horizontal mirror escape after at most one reflection. The general H2 step remains open.
+
+[Published checkpoint and verification details](https://github.com/vbasport/open-math-agents/tree/research/mo-286155-three-orientations/research/mo-286155/checkpoints/2026-12-11)
